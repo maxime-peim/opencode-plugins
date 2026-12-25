@@ -31,6 +31,6 @@
     "prepack": "npm run build"
   },
   "dependencies": {
-    "@opencode/plugin": "~2.2.5"
+    "@opencode/plugin": "~2.5.1"
   }
 }
